@@ -123,9 +123,9 @@ platform. Role repos add only what changes with the operator. Edit upstream,
 
 <div align="center">
 
-**New to the system?** → **[the getting-started site »](https://dotgibson.github.io/dotfiles-web/)**
+**New to the system?** → **[the getting-started site »](https://dotgibson.g3rt.com/)**
 
-**Browse the docs?** → **[the documentation hub »](https://dotgibson.github.io/dotfiles-web/docs)**
+**Browse the docs?** → **[the documentation hub »](https://dotgibson.g3rt.com/docs)**
 
 **Want the rules?** → **[dotfiles-core README + CONTRIBUTING »](https://github.com/dotgibson/dotfiles-core)**
 
